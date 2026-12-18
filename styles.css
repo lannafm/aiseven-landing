@@ -153,6 +153,23 @@ p {
   color: var(--ink);
 }
 
+.btn-outline-light {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.final-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
 .btn-sm {
   padding: 10px 18px;
   font-size: 14px;
@@ -325,6 +342,24 @@ p {
   font-size: 13.5px;
   color: var(--muted);
   margin-bottom: 34px;
+}
+
+.hero-note a,
+.calc-direct-link a {
+  color: #5b4bc4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.calc-direct-link {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--dark-muted);
+}
+
+.calc-direct-link a {
+  color: #b3a3ff;
 }
 
 .hero-stats {
@@ -1574,7 +1609,8 @@ input[type="range"]::-moz-range-thumb {
     width: calc(100% - 24px);
   }
 
-  .final-cta .btn {
+  .final-cta .btn,
+  .final-actions {
     width: 100%;
   }
 
