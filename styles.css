@@ -312,8 +312,13 @@ p {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
   margin-bottom: 16px;
+}
+
+.hero-actions .btn-lg {
+  padding: 16px 20px;
+  font-size: 15px;
 }
 
 .hero-note {
