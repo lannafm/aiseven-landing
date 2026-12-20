@@ -53,3 +53,28 @@
   hoursRange.addEventListener('input', update);
   update();
 })();
+
+(() => {
+  const fab = document.getElementById('tgFab');
+  const popup = document.getElementById('tgPopup');
+  const closeBtn = document.getElementById('tgClose');
+  if (!fab || !popup || !closeBtn) return;
+
+  const toggle = (open) => {
+    popup.hidden = !open;
+    fab.setAttribute('aria-expanded', String(open));
+    if (open) closeBtn.focus({ preventScroll: true });
+  };
+
+  fab.addEventListener('click', () => toggle(popup.hidden));
+  closeBtn.addEventListener('click', () => {
+    toggle(false);
+    fab.focus({ preventScroll: true });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !popup.hidden) {
+      toggle(false);
+      fab.focus({ preventScroll: true });
+    }
+  });
+})();
